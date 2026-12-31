@@ -22,10 +22,8 @@ jobs:
         include:
           - os: macos-13
             arch_label: Intel
-          - os: macos-14
-            arch_label: AppleSilicon
           - os: macos-15
-            arch_label: AppleSilicon-Sequoia
+            arch_label: AppleSilicon
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
