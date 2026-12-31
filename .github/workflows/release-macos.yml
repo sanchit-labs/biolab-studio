@@ -72,7 +72,7 @@ jobs:
       - name: Package as .dmg
         run: |
           chmod +x scripts/make_dmg.sh
-          ./scripts/make_dmg.sh "build/macos-dist/${{ steps.build.outputs.native_arch }}/BioLab Studio.app" "${{ matrix.arch_label }}" "0.1.0"
+          ./scripts/make_dmg.sh "build/macos-dist/${{ steps.build.outputs.native_arch }}/BioLab Studio.app" "${{ matrix.arch_label }}" "0.1.1"
 
       - uses: actions/upload-artifact@v4
         with:

@@ -4,7 +4,7 @@ from setuptools import find_packages, setup
 
 setup(
     name="biolab-studio",
-    version="0.1.0",
+    version="0.1.1",
     description="A local-first desktop workbench for reproducible sequence analysis",
     package_dir={"": "src"},
     packages=find_packages("src"),

@@ -2,14 +2,14 @@
 
 **A local-first desktop workbench for reproducible bioinformatics research.**
 
-`BioLab Studio v0.1.0` · MIT License · Author: Sanchit Rana
+`BioLab Studio v0.1.1` · MIT License · Author: Sanchit Rana
 
 BioLab Studio brings common biological sequence tasks into one lightweight,
 cross-platform desktop application. It helps students and researchers organize
 sequence projects, inspect biological records, run documented analyses, and
 keep the inputs and parameters behind their results traceable.
 
-> **Release status:** v0.1.0 is a working MVP, not a finished product. The
+> **Release status:** v0.1.1 is a working MVP, not a finished product. The
 > features listed under "Current Features" are implemented and usable. The
 > "Roadmap" section lists what is deliberately not built yet; it is never
 > presented as working today.
@@ -45,8 +45,8 @@ your Mac's chip (Apple menu → **About This Mac** → look for "Chip" or
 
 | Mac type | Download |
 | --- | --- |
-| Apple Silicon (M1/M2/M3/M4 — shown as "Apple M…") | `BioLab-Studio-v0.1.0-macOS-AppleSilicon.dmg` |
-| Intel (shown as a model name like "Intel Core i5/i7/i9") | `BioLab-Studio-v0.1.0-macOS-Intel.dmg` |
+| Apple Silicon (M1/M2/M3/M4 — shown as "Apple M…") | `BioLab-Studio-v0.1.1-macOS-AppleSilicon.dmg` |
+| Intel (shown as a model name like "Intel Core i5/i7/i9") | `BioLab-Studio-v0.1.1-macOS-Intel.dmg` |
 
 Get both from the [Releases page](../../releases). Open the `.dmg` and drag
 **BioLab Studio** into the **Applications** shortcut it provides.
@@ -71,9 +71,9 @@ Get both from the [Releases page](../../releases). Open the `.dmg` and drag
   for unsigned open-source macOS software.
 - Windows/Linux packaged installers are not available yet — see Roadmap.
 
-## ✅ Current Features (v0.1.0)
+## ✅ Current Features (v0.1.1)
 
-| Area | Available in v0.1.0 |
+| Area | Available in v0.1.1 |
 | --- | --- |
 | Research projects | Create and open portable projects with project metadata, SQLite history, and structured input/results folders. |
 | Sequence import | Read FASTA, FASTQ, GenBank, EMBL, and gzip-compressed versions; preserve source files, SHA-256 digests, and import timestamps. |

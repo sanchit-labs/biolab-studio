@@ -21,7 +21,7 @@ WORK_DIR="$PROJECT_DIR/build/macos-work/$ARCH_LABEL"
 SPEC_DIR="$PROJECT_DIR/build/specs"
 APP_BUNDLE="$PROJECT_DIR/BioLab Studio.app"
 DIST_APP="$DIST_DIR/BioLab Studio.app"
-APP_VERSION="0.1.0"
+APP_VERSION="0.1.1"
 
 if [[ -x "$PROJECT_DIR/.venv/bin/pyinstaller" ]]; then
     PYINSTALLER="$PROJECT_DIR/.venv/bin/pyinstaller"
