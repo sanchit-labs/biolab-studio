@@ -2,7 +2,7 @@
 
 **A local-first desktop workbench for reproducible bioinformatics research.**
 
-`BioLab Studio v0.1.1` · MIT License · Author: Sanchit Rana
+`BioLab Studio v0.1.1` · MIT License · Author: Sanchit Kumar Rana
 
 BioLab Studio brings common biological sequence tasks into one lightweight,
 cross-platform desktop application. It helps students and researchers organize
