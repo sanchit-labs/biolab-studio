@@ -1,0 +1,29 @@
+name: Python checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install locked dependencies
+        run: python -m pip install -r requirements-lock.txt
+      - name: Install BioLab Studio
+        run: python -m pip install --no-deps .
+      - name: Run tests
+        run: python -m pytest -q
+      - name: Check style
+        run: |
+          ruff check src tests
+          ruff format --check src tests

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use BioLab Studio in research or teaching, please cite this software."
+title: "BioLab Studio: A Reproducible Bioinformatics Research Workbench"
+version: 0.1.0
+date-released: 2026-12-30
+license: MIT
+type: software
+authors:
+  - name: "BioLab Studio contributors"
