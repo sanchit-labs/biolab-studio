@@ -6,11 +6,19 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.9", "3.12"]
+        # The oldest supported interpreter (pyproject: requires-python >=3.9)
+        # is pinned to an older Ubuntu image because current ubuntu-latest
+        # images stop shipping a prebuilt Python 3.9 — this keeps the
+        # minimum-version check meaningful instead of silently dropping it.
+        include:
+          - os: ubuntu-22.04
+            python-version: "3.9"
+          - os: ubuntu-latest
+            python-version: "3.13"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

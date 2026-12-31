@@ -171,7 +171,7 @@ ruff check src tests
 ruff format --check src tests
 ```
 
-CI runs unit tests and lint on every push (Ubuntu, Python 3.9 and 3.12). Tagged
+CI runs unit tests and lint on every push (Ubuntu, Python 3.9 and 3.13). Tagged
 releases (`v*`) additionally trigger a macOS build-and-release workflow that
 compiles, smoke-tests, and packages the Apple Silicon `.dmg` installer on two
 GitHub-hosted runners; the Intel `.dmg` is built and smoke-tested the same way
