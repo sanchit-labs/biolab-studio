@@ -69,7 +69,23 @@ Get both from the [Releases page](../../releases). Open the `.dmg` and drag
   app is from an unidentified developer. Right-click the app → **Open**, or go
   to **System Settings → Privacy & Security → Open Anyway**. This is normal
   for unsigned open-source macOS software.
-- Windows/Linux packaged installers are not available yet — see Roadmap.
+- A Linux build/installer is not available yet — see Roadmap.
+
+## Download (Windows)
+
+`BioLab-Studio-v0.1.1-Windows-x64.zip` from the [Releases page](../../releases)
+— unzip it and run `BioLab Studio.exe`. This is a portable, single-file app,
+not an installer: no files are written outside the folder you unzip it into,
+and nothing is added to the Start Menu or registry.
+
+- **Supported OS:** Windows 10/11, 64-bit. Built and smoke-tested in CI on a
+  fresh GitHub-hosted Windows runner (not the developer's own machine, which
+  is a Mac).
+- **Unsigned build:** no paid code-signing certificate, so Windows SmartScreen
+  will warn "Windows protected your PC" on first run. Click **More info** →
+  **Run anyway**. This is normal for unsigned indie software.
+- A proper Windows installer (vs. this portable `.exe`) and a Linux build are
+  not available yet — see Roadmap.
 
 ## ✅ Current Features (v0.1.1)
 
@@ -95,7 +111,8 @@ marked **planned** in the app and never presented as finished tools.
 - Phylogenetic tree construction and visualization
 - BLAST+ execution against local or remote databases
 - Statistical motif discovery (beyond today's exact/reverse-complement search)
-- Packaged Windows (and Linux) installers
+- A proper Windows installer and a Linux build/installer (a portable Windows
+  `.exe` is already available — see Download above)
 - **Native in-app browsing and import of research papers and public sequence
   records directly from online sources.** This is the next major feature
   planned. Unlike the current optional, user-initiated database lookups, this
@@ -174,9 +191,11 @@ ruff format --check src tests
 CI runs unit tests and lint on every push (Ubuntu, Python 3.9 and 3.13). Tagged
 releases (`v*`) additionally trigger a macOS build-and-release workflow that
 compiles, smoke-tests, and packages the Apple Silicon `.dmg` installer on two
-GitHub-hosted runners; the Intel `.dmg` is built and smoke-tested the same way
-locally, for the reason noted in the Download section above. For architecture
-details and known limits, see [docs/architecture.md](docs/architecture.md)
+GitHub-hosted runners, and a separate Windows build-and-release workflow that
+does the same for the portable `.exe` on a GitHub-hosted Windows runner; the
+Intel `.dmg` is built and smoke-tested the same way locally, for the reason
+noted in the Download section above. For architecture details and known
+limits, see [docs/architecture.md](docs/architecture.md)
 and [docs/troubleshooting.md](docs/troubleshooting.md).
 
 ## Public data and privacy
