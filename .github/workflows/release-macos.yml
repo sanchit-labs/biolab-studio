@@ -1,9 +1,15 @@
 name: macOS release build
 
-# Builds a native .app for each supported Mac architecture, smoke-tests the
-# packaged binary on a machine that is not the developer's own, packages it
-# as a .dmg, and attaches both .dmg files to the GitHub Release for the
-# pushed tag.
+# Builds a native .app, smoke-tests the packaged binary, and packages it as a
+# .dmg on GitHub-hosted runners (machines that are not the developer's own).
+#
+# IMPORTANT: GitHub retired hosted Intel macOS runners — only Apple Silicon
+# (arm64) runner images remain available (macos-15, macos-26 at the time this
+# was written). There is no free, hosted way to CI-build or CI-verify an
+# Intel macOS binary anymore. The Intel .dmg is therefore built and
+# smoke-tested locally on the maintainer's own Intel Mac
+# (scripts/build_macos_app.sh + scripts/make_dmg.sh) and uploaded to the
+# release by hand — this is disclosed in the README, not hidden.
 on:
   push:
     tags:
@@ -20,10 +26,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: macos-13
-            arch_label: Intel
           - os: macos-15
             arch_label: AppleSilicon
+          - os: macos-26
+            arch_label: AppleSilicon-26
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4

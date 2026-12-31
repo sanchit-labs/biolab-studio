@@ -51,14 +51,19 @@ your Mac's chip (Apple menu → **About This Mac** → look for "Chip" or
 Get both from the [Releases page](../../releases). Open the `.dmg` and drag
 **BioLab Studio** into the **Applications** shortcut it provides.
 
-- **Supported OS range:** macOS 12 (Monterey) and later. Each release's build
-  is compiled and smoke-tested in CI on fresh macOS runners (currently Intel
-  on Ventura and Apple Silicon on Sonoma/Sequoia) — machines other than the
-  developer's own laptop — so the packaged app is confirmed to actually launch
-  before it's published, not just asserted to work. Monterey itself, and any
-  macOS version not yet released, can't be exercised by CI and aren't
-  separately verified; the minimum-OS declaration reflects intent, not a test
-  result for every version in that range.
+- **Supported OS range:** macOS 12 (Monterey) and later.
+  - The **Apple Silicon** `.dmg` is compiled and smoke-tested in CI on two
+    separate, fresh GitHub-hosted runners (machines other than the
+    developer's own) — one on an older and one on a newer macOS release — so
+    it's confirmed to actually launch before publishing, not just asserted to.
+  - The **Intel** `.dmg` is built and smoke-tested on the maintainer's own
+    Intel Mac only: GitHub discontinued free hosted Intel macOS runners, so
+    there is currently no third-party machine to CI-verify an Intel build on.
+    This is disclosed here rather than silently assumed away.
+  - Monterey itself, and any macOS version newer than what's listed above,
+    can't be exercised by CI and aren't separately verified; the minimum-OS
+    declaration reflects intent, not a test result for every version in that
+    range.
 - **Unsigned build:** this is an indie, ad-hoc-signed build (no paid Apple
   Developer certificate). On first launch, macOS Gatekeeper will warn that the
   app is from an unidentified developer. Right-click the app → **Open**, or go
@@ -168,10 +173,11 @@ ruff format --check src tests
 
 CI runs unit tests and lint on every push (Ubuntu, Python 3.9 and 3.12). Tagged
 releases (`v*`) additionally trigger a macOS build-and-release workflow that
-compiles, smoke-tests, and packages both the Intel and Apple Silicon `.dmg`
-installers described above. For architecture details and known limits, see
-[docs/architecture.md](docs/architecture.md) and
-[docs/troubleshooting.md](docs/troubleshooting.md).
+compiles, smoke-tests, and packages the Apple Silicon `.dmg` installer on two
+GitHub-hosted runners; the Intel `.dmg` is built and smoke-tested the same way
+locally, for the reason noted in the Download section above. For architecture
+details and known limits, see [docs/architecture.md](docs/architecture.md)
+and [docs/troubleshooting.md](docs/troubleshooting.md).
 
 ## Public data and privacy
 
