@@ -1,5 +1,8 @@
 # Troubleshooting
 
+> This page describes the Python app, v0.1.x. For v0.2.0, see
+> [`native/README.md`](../native/README.md).
+
 - **PySide6 installation fails on an older Mac:** create the environment with a
   Python version supported by the available PySide6 wheel for Intel macOS. The
   system's Python 3.9 may be too old for current package wheels on some OS

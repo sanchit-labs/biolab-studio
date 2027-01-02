@@ -1,5 +1,8 @@
 # User guide
 
+> This page describes the Python app, v0.1.x. For v0.2.0, see
+> [`native/README.md`](../native/README.md).
+
 1. Choose **Create project**. BioLab Studio creates a portable folder containing
    `project.json`, `project.sqlite`, and input/results/figures/reports folders.
 2. Use **Import sequence files** to add FASTA, FASTQ, GenBank, EMBL, or gzip

@@ -1,5 +1,8 @@
-name: macOS release build
+name: Python app (v0.1.x), macOS build
 
+# For the Python app, v0.1.x only. It is started by hand: v0.2.0 and later are
+# built from native/, and a tag must not attach the old app to their releases.
+#
 # Builds a native .app, smoke-tests the packaged binary, and packages it as a
 # .dmg on GitHub-hosted runners (machines that are not the developer's own).
 #
@@ -11,9 +14,6 @@ name: macOS release build
 # (scripts/build_macos_app.sh + scripts/make_dmg.sh) and uploaded to the
 # release by hand — this is disclosed in the README, not hidden.
 on:
-  push:
-    tags:
-      - "v*"
   workflow_dispatch: {}
 
 permissions:

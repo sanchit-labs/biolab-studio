@@ -1,5 +1,8 @@
 # Installation
 
+> This page describes the Python app, v0.1.x. For v0.2.0, see
+> [`native/README.md`](../native/README.md).
+
 ## Supported environment
 
 BioLab Studio targets Python 3.9 or newer on Windows x64 and macOS. The Qt

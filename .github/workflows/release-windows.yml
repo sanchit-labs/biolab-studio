@@ -1,15 +1,13 @@
-name: Windows release build
+name: Python app (v0.1.x), Windows build
 
+# For the Python app, v0.1.x only. Its zip has the same name as the native
+# app's, so never give it a v0.2.0 or later tag.
+#
 # Builds a single-file BioLab Studio.exe with PyInstaller, smoke-tests it on
 # a GitHub-hosted Windows runner (not the developer's own machine, which is
 # a Mac), zips it, and attaches the zip to the GitHub Release for the given
-# tag. Triggered automatically on future "v*" tag pushes; for an existing
-# release (e.g. adding this asset to v0.1.1 after the fact), dispatch
-# manually with the target tag as input.
+# tag. Started by hand with the target tag as input.
 on:
-  push:
-    tags:
-      - "v*"
   workflow_dispatch:
     inputs:
       release_tag:

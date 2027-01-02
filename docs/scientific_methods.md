@@ -1,5 +1,28 @@
 # Scientific methods and conventions
 
+## v0.2.0
+
+- GC percentage is `(G + C) / sequence length × 100`. Ambiguous symbols count
+  towards the length, so they lower the percentage. They are also reported
+  separately.
+- Translation uses the standard genetic code. A codon that contains an ambiguous
+  symbol becomes `X`, and bases left over at the end are dropped.
+- The ORF finder scans all six frames and pairs every ATG with the first
+  in-frame stop after it, so one stop can appear in several nested candidates.
+  The minimum length is in codons and includes the start and the stop.
+  Coordinates are 1-based inclusive on the original sequence, including for the
+  reverse strand. These are candidates, not confirmed genes.
+- Global alignment is Needleman-Wunsch and local alignment is Smith-Waterman.
+  Scores are fixed at match +1, mismatch −1, and gap −2 for every gap position.
+  Identity is exact matches divided by the columns where neither sequence has a
+  gap. The two lengths multiplied together must stay under 50 million.
+- Motif search is case-insensitive exact matching, including overlapping hits,
+  on the strand shown.
+- FASTQ quality is the mean Phred score over the file. Records whose sequence
+  and quality lengths differ are skipped.
+
+## v0.1.x
+
 - DNA/RNA GC percentage is `(G + C) / (A + C + G + T/U) × 100`; ambiguous
   symbols are excluded from that denominator and reported separately.
 - Protein molecular weight is a Biopython sequence-based estimate for standard

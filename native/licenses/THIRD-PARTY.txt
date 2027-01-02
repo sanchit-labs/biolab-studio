@@ -1,0 +1,23 @@
+Third-party software in BioLab Studio v0.2.0
+
+BioLab Studio is released under the MIT License. Its downloads also contain the
+software below, which keeps its own license.
+
+Qt 6.8.3
+  License: GNU Lesser General Public License, version 3 (LGPL-3.0.txt, which
+           builds on GPL-3.0.txt)
+  Source:  https://download.qt.io/archive/qt/6.8/6.8.3/
+  Notices: https://doc.qt.io/qt-6.8/licenses-used-in-qt.html
+  The app links to unmodified Qt libraries as separate files, so you can
+  replace them with your own build of Qt.
+
+In the Windows download only
+  GCC runtime libraries (libgcc_s_seh-1.dll, libstdc++-6.dll)
+    GNU General Public License, version 3, with the GCC Runtime Library
+    Exception: https://www.gnu.org/licenses/gcc-exception-3.1.html
+  winpthreads (libwinpthread-1.dll)
+    MIT and BSD licenses: https://www.mingw-w64.org/
+  Mesa (opengl32sw.dll)
+    MIT license: https://docs.mesa3d.org/license.html
+  Direct3D shader compiler (D3Dcompiler_47.dll)
+    Copyright Microsoft Corporation, redistributed as supplied with Qt

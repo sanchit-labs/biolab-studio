@@ -1,5 +1,8 @@
 # Biological algorithms
 
+> This page describes the Python app, v0.1.x. For v0.2.0, see
+> [`native/README.md`](../native/README.md).
+
 Parsing delegates FASTA, FASTQ, GenBank, and EMBL syntax to Biopython SeqIO.
 The aligner is Biopython's dynamic-programming PairwiseAligner. ORFs are found
 by direct six-frame codon scans. Exact motif matching uses overlapping substring

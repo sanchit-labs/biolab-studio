@@ -1,5 +1,8 @@
 # Architecture
 
+> This page describes the Python app, v0.1.x. For v0.2.0, see
+> [`native/README.md`](../native/README.md).
+
 - `ui/`: PySide6 interface. It calls package functions and stores user-visible
   outputs in the active project.
 - `bioinformatics/`: parsing, statistics, ORFs, alignment, motifs, and
